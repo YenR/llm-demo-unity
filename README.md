@@ -19,3 +19,7 @@ A minimal Unity 6.0 "stub" project that shows how to call a locally-running LLM 
 4. If needed, download or update the Newtonsoft Json and TMPro packages
 5. Open the script `LLMScript.cs` and adjust `model` and `baseUrl` (or edit them within the Unity inspector)
 6. Run the Unity game and press the button
+
+## Screenshot
+
+![Screenshot of the Unity LLM prototype](Screenshot-unity-llm.png)
